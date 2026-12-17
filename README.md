@@ -76,4 +76,4 @@ akilli-belge-tarayici/
 
 ## Proje sahibi
 
-Ad Soyad · Öğrenci No
+Ad Soyad:Sami Yusuf  Yönter · Öğrenci No:255815039
